@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Review Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>ReviewHub</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#add-review">Write Review</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>Customer Review Management System</h1>
+            <p>Share your experience. Help businesses improve.</p>
+            <a href="#add-review" class="btn">Write a Review</a>
+        </section>
+
+<section id="about">
+    <h2>About Our System</h2>
+
+    <div class="about-content">
+        <p>
+            Customer Review Management System is a web-based
+            application designed to collect, display and manage
+            customer feedback.
+        </p>
+
+        <p>
+            It helps businesses understand customer experiences,
+            monitor ratings and improve their services through
+            organized feedback management.
+        </p>
+    </div>
+</section>
+
+        <section id="add-review" class="review-form">
+            <h2>Share Your Feedback</h2>
+
+            <form id="reviewForm">
+                <input type="text" id="customerName"
+                    placeholder="Enter your name" required>
+
+                <input type="text" id="businessName"
+                    placeholder="Enter business name" required>
+
+                <select id="rating" required>
+                    <option value="">Select Rating</option>
+                    <option value="5">★★★★★ - Excellent</option>
+                    <option value="4">★★★★ - Very Good</option>
+                    <option value="3">★★★ - Good</option>
+                    <option value="2">★★ - Average</option>
+                    <option value="1">★ - Poor</option>
+                </select>
+
+                <textarea id="comment"
+                    placeholder="Write your feedback..."
+                    required></textarea>
+
+                <button type="submit">Submit Review</button>
+            </form>
+        </section>
+
+        
+<section id="reviews">
+    <h2>Customer Reviews</h2>
+
+    <div class="filter-controls">
+        <input type="text" id="searchReview"
+            placeholder="Search by customer or business name">
+
+        <select id="filterRating">
+            <option value="all">All Ratings</option>
+            <option value="5">5 Stars</option>
+            <option value="4">4 Stars</option>
+            <option value="3">3 Stars</option>
+            <option value="2">2 Stars</option>
+            <option value="1">1 Star</option>
+        </select>
+    </div>
+
+    <div id="reviewList"></div>
+</section>
+
+
+<section id="rating-summary">
+    <h2>Rating Summary</h2>
+
+    <div class="stats">
+        <div class="stat-card">
+            <h3>5 Star Reviews</h3>
+            <p id="fiveStar">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>4 Star Reviews</h3>
+            <p id="fourStar">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>3 Star Reviews</h3>
+            <p id="threeStar">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>2 Star Reviews</h3>
+            <p id="twoStar">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>1 Star Reviews</h3>
+            <p id="oneStar">0</p>
+        </div>
+    </div>
+</section>
+
+        <section id="dashboard">
+            <h2>Admin Dashboard</h2>
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>Total Reviews</h3>
+                    <p id="totalReviews">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Average Rating</h3>
+                    <p id="averageRating">0</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 ReviewHub | Customer Review Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
